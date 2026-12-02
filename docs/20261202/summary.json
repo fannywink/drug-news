@@ -1,12 +1,12 @@
 {
-  "headline": "李대통령 마약 전면전 주문, 대마 513㎏ 적발",
+  "headline": "라텍스 베개로 위장한 대마 513kg 밀반입 조직 검거",
   "categories": [
     {
       "name": "사건·사고",
       "items": [
         {
-          "title": "라텍스 베개 위장 대마 513㎏ 적발",
-          "summary": "라텍스 베개로 위장한 태국산 대마 513kg(256만여 명 투약분)을 들여온 국제 마약조직 9명이 구속됐다. 세관 검사 혜택이 있는 수출입관리 우수업체를 이용했고, 국내 유통 전에 모두 압수됐다.",
+          "title": "라텍스 베개 위장 대마 513kg 적발",
+          "summary": "부산경찰청이 태국산 대마 513kg(약 256만 명 투약분)을 라텍스 베개로 위장해 들여온 외국인 9명을 구속했다. 수출입관리 우수업체를 통해 반입됐으며, 국내 유통 전에 모두 압수됐다.",
           "youth": false,
           "sources": [
             {
@@ -26,23 +26,15 @@
               "url": "https://www.joongang.co.kr/article/25483538"
             },
             {
-              "press": "YTN",
-              "url": "https://www.ytn.co.kr/_ln/0115_202612011307456045"
-            },
-            {
               "press": "경향신문",
               "url": "https://www.khan.co.kr/article/202612011224001"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261130131000051?input=1195m"
             }
           ],
           "_no": 1
         },
         {
-          "title": "지인에게 케타민 권유한 베트남인 송치",
-          "summary": "불법 체류 중인 20대 베트남인이 마약 경험이 없던 여자친구와 지인에게 케타민을 권유해 함께 투약한 혐의로 송치됐다. 주변인의 권유가 투약 확산 경로가 된 사례다.",
+          "title": "마약 무경험 지인에게 케타민 권유",
+          "summary": "불법체류 중인 20대 베트남인이 투약 경험이 없는 여자친구와 지인에게 케타민을 권해 함께 투약한 혐의로 송치됐다. 가까운 사이에서 시작되는 권유 사례로 참고할 수 있다.",
           "youth": false,
           "sources": [
             {
@@ -55,6 +47,18 @@
             }
           ],
           "_no": 2
+        },
+        {
+          "title": "신종마약 특송 반입 베트남인 징역 5년",
+          "summary": "신종 마약류를 항공 특송으로 국내에 들여온 20대 베트남인이 창원지법에서 징역 5년과 추징금 20만 원을 선고받았다. 우편·특송을 이용한 반입 수법의 사례다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201158000052?input=1195m"
+            }
+          ],
+          "_no": 3
         }
       ]
     },
@@ -63,7 +67,7 @@
       "items": [
         {
           "title": "마약류 진통제 안전사용 안내문 활용",
-          "summary": "대한약사회가 식약처·대한통증학회 공동 제작 '마약류 진통제 안전사용 안내문'을 약국 복약지도에 활용하도록 안내했다. 가족과도 나눠 먹지 말라는 점을 강조한다.",
+          "summary": "대한약사회가 식약처·대한통증학회가 만든 마약류 진통제 안전사용 안내문을 약국 복약지도에 쓰도록 안내했다. 가족 간에도 나눠 먹지 않도록 하는 등 오남용 예방이 목적이다.",
           "youth": false,
           "sources": [
             {
@@ -71,7 +75,7 @@
               "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550336"
             }
           ],
-          "_no": 3
+          "_no": 4
         }
       ]
     },
@@ -79,61 +83,13 @@
       "name": "정책·제도",
       "items": [
         {
-          "title": "李대통령 \"마약 무관용·전면전\" 주문",
-          "summary": "이재명 대통령이 마약 범죄에 무관용 원칙을 밝히고, 밀반입부터 제조·유통·판매까지 전 경로 차단과 불법 수익 환수를 주문했다. 모든 기관이 역량을 결집해 마약 전면전을 준비하라고 했다.",
-          "youth": false,
-          "sources": [
-            {
-              "press": "YTN",
-              "url": "https://www.ytn.co.kr/_ln/0101_202612011159288970"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261201066800001?input=1195m"
-            },
-            {
-              "press": "동아일보",
-              "url": "https://www.donga.com/news/Politics/article/all/20261201/135120531/1"
-            },
-            {
-              "press": "중앙일보",
-              "url": "https://www.joongang.co.kr/article/25483471"
-            },
-            {
-              "press": "YTN",
-              "url": "https://www.ytn.co.kr/_ln/0101_202612011003355251"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261201017700011?input=1195m"
-            },
-            {
-              "press": "동아일보",
-              "url": "https://www.donga.com/news/Politics/article/all/20261201/135118534/2"
-            }
-          ],
-          "_no": 4
-        },
-        {
-          "title": "경찰, 전국 마약수사대장 회의 소집",
-          "summary": "경찰청이 전국 마약수사대장 회의에서 수사 역량 총동원과 해외 공급망 차단, 국제공조 강화를 주문했다. 내년 5월 시행 예정인 마약범죄 위장수사 준비도 언급됐다.",
+          "title": "경찰, 전국 마약수사대장 회의",
+          "summary": "경찰청이 전국 마약수사대장 회의에서 수사 역량 총동원과 해외 공급망 차단, 국제공조 강화를 주문했다. 내년 5월 시행 예정인 마약범죄 위장수사도 언급됐다.",
           "youth": false,
           "sources": [
             {
               "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/PYH20261201194000013?input=1196m"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/PYH20261201194100013?input=1196m"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/PYH20261201193600013?input=1196m"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/PYH20261201193800013?input=1196m"
+              "url": "https://www.yna.co.kr/view/AKR20261201156300004?input=1195m"
             },
             {
               "press": "경향신문",
@@ -142,22 +98,22 @@
             {
               "press": "YTN",
               "url": "https://www.ytn.co.kr/_ln/0103_202612011718138670"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261201156300004?input=1195m"
             }
           ],
           "_no": 5
         },
         {
-          "title": "비대면진료법 시행, 마약류 처방 금지 유지",
-          "summary": "12월 24일 시행되는 비대면진료법에서도 마약류 등 오남용 우려 의약품의 비대면진료 처방 금지는 달라지지 않는다. 약 배송은 예외적으로만 허용된다는 내용의 기고다.",
+          "title": "마약류 처방 DUR 확인 의무화 임박",
+          "summary": "마약류의약품 처방 시 DUR 확인이 오는 24일부터 의무화된다. 심평원은 마약류통합관리시스템과 연계해 점검 여부를 분석하고, 마약류는 팝업창 색상을 구분해 표시한다.",
           "youth": false,
           "sources": [
             {
+              "press": "데일리팜",
+              "url": "https://new.dailypharm.com/user/news/345254?REFERER=NP"
+            },
+            {
               "press": "약사공론",
-              "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550301"
+              "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550429"
             }
           ],
           "_no": 6
@@ -165,8 +121,8 @@
       ]
     }
   ],
-  "daily_comment": "대마 밀반입과 지인 권유 투약 사례는 공급 차단과 함께 주변의 권유에 대응하는 교육이 필요함을 보여 줍니다. 약국에서는 의료용 마약류 진통제를 타인과 나누지 않도록 복약지도를 이어가 주세요.",
-  "excluded_count": 79,
+  "daily_comment": "대마 밀반입과 지인 대상 투약 권유 사례는 유통 경로와 권유 상황을 교육에 쓸 수 있는 자료입니다. 약국에서의 마약류 진통제 복약지도와 DUR 확인 의무화도 현장에서 함께 챙겨 주세요.",
+  "excluded_count": 80,
   "date": "2026.12.02",
   "weekend": false
 }
