@@ -121,6 +121,48 @@ def search_news(query: str, cutoff: datetime) -> list:
     return found
 
 
+
+# 여러 소식을 한데 모은 기사(뉴스 브리핑·주요 뉴스 모음 등)는 제목만 보고 처음부터 제외함
+ROUNDUP_PATTERNS = ["주요뉴스", "주요 뉴스", "뉴스브리핑", "뉴스 브리핑", "이 시각", "헤드라인", "아침신문",
+                    "아침 신문", "오늘의 뉴스", "뉴스 모음", "간추린", "주요기사", "주요 기사", "한눈에",
+                    "포토뉴스", "사진기사", "오늘의 운세"]
+
+
+def drop_roundups(articles: list) -> list:
+    kept = [a for a in articles if not any(p in a["title"] for p in ROUNDUP_PATTERNS)]
+    if len(kept) != len(articles):
+        print(f"[뉴스 모음 제외] {len(articles) - len(kept)}건")
+    return kept
+
+
+def article_length(url: str) -> int:
+    """기사 페이지의 본문 글자 수(대략). 열지 못하면 0"""
+    try:
+        r = requests.get(url, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+        r.encoding = r.apparent_encoding or r.encoding
+        t = re.sub(r"(?is)<(script|style|noscript|header|footer|nav)[^>]*>.*?</\1>", " ", r.text)
+        t = re.sub(r"<[^>]+>", " ", t)
+        return len(re.sub(r"\s+", "", html.unescape(t)))
+    except requests.RequestException:
+        return 0
+
+
+def one_per_press(srcs: list) -> list:
+    """같은 사안을 한 언론사가 여러 건 냈으면 분량이 가장 많은 기사 하나만 남김"""
+    by_press = {}
+    for x in srcs:
+        by_press.setdefault(x["press"], []).append(x)
+    out = []
+    for press, items in by_press.items():
+        if len(items) == 1:
+            out.append(items[0])
+        else:
+            best = max(items, key=lambda x: article_length(x["url"]))
+            print(f"[언론사별 1건] {press} {len(items)}건 중 1건 선택")
+            out.append(best)
+    return out
+
+
 def collect(hours: int) -> list:
     cutoff = datetime.now(KST) - timedelta(hours=hours)
     by_url, seen_titles = {}, set()
@@ -139,6 +181,8 @@ def collect(hours: int) -> list:
                 if not any(t in a["title"] + a["description"] for t in EXCLUDE_TERMS)]
     if before != len(articles):
         print(f"[제외어] {before - len(articles)}건 제외 ({', '.join(EXCLUDE_TERMS)})")
+
+    articles = drop_roundups(articles)
 
     # 매체별 수집 건수 확인 (0건 매체는 RSS 보완 검토)
     counts = Counter(a["press"] for a in articles)
@@ -161,6 +205,9 @@ USER_PROMPT = """아래는 {period} 수집한 기사 목록(제목·요약문)�
 [작성 규칙]
 1. 실제 마약류와 관련된 기사만 대상으로 한다. 불법 마약, 의료용 마약류·향정신성의약품 오남용, 관련 정책·단속·예방·치료·재활이 해당한다.
    '마약김밥', '마약 같은 매력'처럼 비유적으로 쓰인 기사는 제외한다.
+   마약류가 기사의 중심 주제인 기사만 고른다. 제목이 마약류와 직접 관련 없는 다른 사건·이슈를 다루고
+   요약문에서 마약류가 곁가지로만 언급되는 기사, 여러 민생·사회 이슈를 한데 묶어 짧게 다룬 기사,
+   다른 사건(폭행·피습·사고 등) 보도 중 마약 투약 여부만 덧붙여 언급한 기사는 제외한다.
 2. 같은 사건·사안을 다룬 여러 기사는 하나로 묶고, 그 기사들의 id를 모두 sources에 숫자로 넣는다.
    sources에는 실제로 그 사안을 다룬 기사의 id만 넣는다.
 3. 다음 기사는 교육·재활 현장에 쓸 정보가 없으므로 제외한다.
@@ -249,7 +296,7 @@ def summarize(articles: list, max_items: int, period: str) -> dict:
                     seen.add(a["url"])
                     srcs.append({"press": a["press"], "url": a["url"]})
             if srcs:
-                item["sources"] = srcs
+                item["sources"] = one_per_press(srcs)
                 kept.append(item)
         cat["items"] = kept
 
@@ -309,6 +356,9 @@ def main():
     date_str = today.strftime("%Y.%m.%d")
     day_dir = os.path.join(OUTPUT_DIR, today.strftime("%Y%m%d"))
     os.makedirs(day_dir, exist_ok=True)
+    for f in os.listdir(day_dir):  # 같은 날 다시 실행하면 예전 카드 이미지는 지움
+        if f.startswith("card_") and f.endswith(".png"):
+            os.remove(os.path.join(day_dir, f))
 
     if today.weekday() == 0:  # 월요일: 주말 포함
         hours, max_items, period = MONDAY_HOURS, MONDAY_MAX, "지난 금요일 아침부터 오늘 아침까지(주말 포함, 약 72시간)"

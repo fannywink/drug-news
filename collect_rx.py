@@ -20,7 +20,8 @@ from datetime import datetime, timedelta
 import anthropic
 
 import make_cardnews
-from collect_and_summarize import EXCLUDE_TERMS, KST, MODEL, PRESS, search_news
+from collect_and_summarize import (EXCLUDE_TERMS, KST, MODEL, PRESS, drop_roundups,
+                                   one_per_press, search_news)
 
 # ─────────────────────────────────────────
 # 설정 (필요하면 여기만 고치면 됨)
@@ -67,6 +68,7 @@ def collect(hours: int) -> list:
             seen.add(key)
     arts = sorted(by_url.values(), key=lambda x: x["published"], reverse=True)
     arts = [a for a in arts if not any(t in a["title"] + a["description"] for t in EXCLUDE_TERMS)]
+    arts = drop_roundups(arts)
     counts = Counter(a["press"] for a in arts)
     print(f"\n[수집] 총 {len(arts)}건")
     for name in PRESS.values():
@@ -95,6 +97,8 @@ C. 일반의약품 오남용: 약국에서 처방 없이 살 수 있는 약(수�
    단, 실수로 약을 잘못 먹은 단순 안전사고나 의약품 일반 정보 기사는 제외한다.
 
 [제외할 기사]
+- 의료용 마약류·약물 오남용이 중심 주제가 아닌 기사: 다른 사건·이슈가 중심이고 약물은 곁가지로만 언급된 기사,
+  여러 민생·사회 이슈를 한데 묶어 짧게 다룬 기사, 다른 사건 보도 중 약물 복용 여부만 덧붙인 기사
 - 필로폰·대마·코카인·엑스터시 등 불법 마약만 다룬 기사 (의료용 마약류가 함께 관련되면 포함)
 - 기관·단체·지자체·기업의 캠페인, 행사, 교육, 기부, 업무협약(MOU), 수상 등 활동 소식과 홍보성 기사
 - 코리아스타트업포럼(코스포) 등 비대면진료·의약품 배송 플랫폼 업계의 주장이나 입장을 전하는 기사
@@ -163,7 +167,7 @@ def summarize(articles: list, max_items: int, period: str) -> dict:
                     seen.add(a["url"])
                     srcs.append({"press": a["press"], "url": a["url"]})
             if srcs and left > 0:
-                item["sources"] = srcs
+                item["sources"] = one_per_press(srcs)
                 kept.append(item)
                 left -= 1
         cat["items"] = kept
@@ -217,6 +221,9 @@ def main():
 
     day_dir = os.path.join(OUTPUT_DIR, today.strftime("%Y%m%d"))
     os.makedirs(day_dir, exist_ok=True)
+    for f in os.listdir(day_dir):  # 같은 날 다시 실행하면 예전 카드 이미지는 지움
+        if f.startswith("card_") and f.endswith(".png"):
+            os.remove(os.path.join(day_dir, f))
     text = to_text(summary)
     with open(os.path.join(day_dir, "briefing.txt"), "w", encoding="utf-8") as f:
         f.write(text)
