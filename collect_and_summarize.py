@@ -1,7 +1,7 @@
 """
 마약류 뉴스 수집·요약 (1단계)
 
-- 네이버 클라우드 NAVER API HUB의 뉴스 검색 API로 기사를 수집함 (평일 24시간, 월요일은 주말 포함 72시간)
+- 네이버 클라우드 NAVER API HUB의 뉴스 검색 API로 기사를 수집함 (수·금 48시간, 월요일은 주말 포함 72시간)
 - 지정한 10개 매체 기사만 남기고 중복을 제거함
 - Claude API로 관련성 판별 → 사건별 묶기 → 단체 활동 소식 제외 → 사건·사고 1~2건 + 청소년·예방·치료재활 정보로 최대 6건 선정 → 요약함
 - 결과는 docs/날짜/ 폴더에 summary.json, briefing.txt, 카드뉴스 PNG, 링크 모음, 웹페이지(index.html)로 저장함
@@ -27,8 +27,8 @@ import requests
 # 설정
 # ─────────────────────────────────────────
 KST = timezone(timedelta(hours=9))
-# 발행 일정: 월~금. 월요일은 금요일 아침 이후(주말 포함) 기사를 모아 더 많이 실음
-WEEKDAY_HOURS, MONDAY_HOURS = 24, 72
+# 발행 일정: 월·수·금. 월요일은 금요일 아침 이후 72시간, 수·금요일은 직전 발행 이후 48시간
+WEEKDAY_HOURS, MONDAY_HOURS = 48, 72
 WEEKDAY_MAX, MONDAY_MAX = 6, 10
 
 # 이 단어가 제목·요약에 들어간 기사는 처음부터 제외함 (필요하면 추가)
@@ -229,7 +229,10 @@ USER_PROMPT = """아래는 {period} 수집한 기사 목록(제목·요약문)�
    청소년이 관련된 사건·사고는 "사건·사고"로 분류하고 youth를 true로 한다. 해당 기사가 없는 분류는 생략한다.
 5. summary는 제공된 제목·요약문에 있는 사실만 사용하고 추측하지 않는다. 2문장, 120자 이내로, 기사 문장을 그대로 옮기지 말고 새로 구성한다.
 6. 청소년과 관련된 사안은 분류와 관계없이 youth를 true로 한다.
-7. headline에는 오늘 가장 중요한 이슈를 한 문장(30자 이내)으로 쓴다.
+7. headline에는 표지에 올릴 핵심 이슈를 한 문장(30자 이내)으로 쓴다. 고르는 순서는 다음과 같다.
+   1순위: 사건·사고(투약·유통·밀반입 적발, 과다복용 사고 등). 여러 건이면 청소년이 관련된 사건을 먼저 고른다.
+   2순위: 사건·사고가 없을 때만 청소년 관련 사안이나 실태조사·통계 같은 새로운 정보.
+   정부·지자체·국회의 정책·제도·발표는 다른 사안이 하나도 없을 때만 헤드라인으로 쓴다.
 8. daily_comment에는 오늘 뉴스를 바탕으로 예방교육·치료재활 현장에 주는 메시지를 2문장, 120자 이내로 쓴다.
    기사에 없는 법 조항·수치·제도명을 지어내지 않고, 공포를 조장하지 않는 차분한 어조로 쓴다.
 9. excluded_count에는 관련 없거나, 단체 활동 소식이거나, 우선순위에서 밀려 제외한 기사 수를 쓴다.
@@ -363,13 +366,15 @@ def main():
     if today.weekday() == 0:  # 월요일: 주말 포함
         hours, max_items, period = MONDAY_HOURS, MONDAY_MAX, "지난 금요일 아침부터 오늘 아침까지(주말 포함, 약 72시간)"
     else:
-        hours, max_items, period = WEEKDAY_HOURS, WEEKDAY_MAX, "최근 24시간 동안"
+        hours, max_items, period = WEEKDAY_HOURS, WEEKDAY_MAX, "최근 48시간 동안"
     print(f"[기간] 최근 {hours}시간, 최대 {max_items}건")
 
     articles = collect(hours)
     summary = summarize(articles, max_items, period)
     summary["date"] = date_str
     summary["weekend"] = today.weekday() == 0
+    if today.weekday() != 0:
+        summary["period_label"] = "최근 이틀 소식"
 
     text = to_text(summary, date_str)
     with open(os.path.join(day_dir, "briefing.txt"), "w", encoding="utf-8") as f:
