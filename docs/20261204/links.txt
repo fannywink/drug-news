@@ -5,13 +5,11 @@
   YTN https://www.ytn.co.kr/_ln/0103_202612031408197520
   한겨레 https://www.hani.co.kr/arti/society/society_general/1290341.html
   동아일보 https://www.donga.com/news/Society/article/all/20261203/135135810/1
-  연합뉴스 https://www.yna.co.kr/view/AKR20261203087500004?input=1195m
   경향신문 https://www.khan.co.kr/article/202612031200001
-2. 청소년 마약 중독, 입원할 병원이 없다
-  연합뉴스 https://www.yna.co.kr/view/AKR20261203164300797?input=1195m
+  연합뉴스 https://www.yna.co.kr/view/AKR20261203087500004?input=1195m
 
 [사건·사고]
-3. SNS 필로폰 유통망 200명 적발
+2. SNS 필로폰 유통망, 중고생 운반책
   동아일보 https://www.donga.com/news/Society/article/all/20261204/135141123/2
   YTN https://www.ytn.co.kr/_ln/0103_202612032309479715
   JTBC https://news.jtbc.co.kr/article/NB12331163?influxDiv=NAVER
@@ -19,19 +17,24 @@
   중앙일보 https://www.joongang.co.kr/article/25484275
   경향신문 https://www.khan.co.kr/article/202612031251001
   연합뉴스 https://www.yna.co.kr/view/AKR20261203091200004?input=1195m
-4. 유흥주점 '마약방' 집단투약 조직 검거
-  YTN https://www.ytn.co.kr/_ln/0115_202612031646156807
-  JTBC https://news.jtbc.co.kr/article/NB12331246?influxDiv=NAVER
-  중앙일보 https://www.joongang.co.kr/article/25484332
-  연합뉴스 https://www.yna.co.kr/view/AKR20261203118800052?input=1195m
+3. 과수원 위장 대마 재배·유통 일당
+  YTN https://www.ytn.co.kr/_ln/0103_202612041655360237
+  JTBC https://news.jtbc.co.kr/article/NB12331434?influxDiv=NAVER
+  동아일보 https://www.donga.com/news/Society/article/all/20261204/135143148/1
+  한겨레 https://www.hani.co.kr/arti/society/society_general/1290543.html
+  연합뉴스 https://www.yna.co.kr/view/AKR20261204062300004?input=1195m
+  경향신문 https://www.khan.co.kr/article/202612041200011
 
 [치료·재활]
-5. 식약처 마약류중독자관리시스템 신규 구축
+4. 마약류중독자관리시스템 구축 추진
   연합뉴스 https://www.yna.co.kr/view/AKR20261203170900017?input=1195m
   데일리팜 https://new.dailypharm.com/user/news/345352?REFERER=NP
 
 [정책·제도]
-6. 프로포폴 의료쇼핑 의심 43명 수사의뢰
+5. 중점관리 일반약 지정 약사법 개정안
+  데일리팜 https://www.dailypharm.com/user/news/345299?REFERER=NP
+  약사공론 https://www.kpanews.co.kr/news/articleView.html?idxno=550549
+6. 프로포폴 의료쇼핑 43명 수사 의뢰
   JTBC https://news.jtbc.co.kr/article/NB12331149?influxDiv=NAVER
   데일리팜 https://new.dailypharm.com/user/news/345329?REFERER=NP
   약사공론 https://www.kpanews.co.kr/news/articleView.html?idxno=550584
