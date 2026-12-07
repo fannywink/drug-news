@@ -1,0 +1,185 @@
+{
+  "headline": "충북 과수원서 대마 재배·유통 일당 검거",
+  "categories": [
+    {
+      "name": "사건·사고",
+      "items": [
+        {
+          "title": "과수원 대마 재배·유통 조직 검거",
+          "summary": "태국에서 대마 종자를 몰래 들여와 충북 보은 과수원에서 재배·유통한 일당이 붙잡혔다. 세관 적발을 피하려 종자만 밀반입했고, 과수원 주인도 가담했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612041655360237"
+            },
+            {
+              "press": "JTBC",
+              "url": "https://news.jtbc.co.kr/article/NB12331434?influxDiv=NAVER"
+            },
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Society/article/all/20261204/135143148/1"
+            },
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1290543.html"
+            },
+            {
+              "press": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612041200011"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204062300004?input=1195m"
+            }
+          ],
+          "_no": 1
+        },
+        {
+          "title": "마약 투약 후 차량 연쇄 절도",
+          "summary": "마약에 취한 상태로 차량 3대를 훔친 혐의로 20대 남성이 구속됐다. 용인동부경찰서가 절도와 마약류관리법 위반 혐의로 수사 중이다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612071003337446"
+            }
+          ],
+          "_no": 2
+        },
+        {
+          "title": "남경필 아들, 약물 오남용 수사",
+          "summary": "스토킹·협박 혐의로 구속 송치된 남경필 전 지사의 아들이 향정신성의약품 오남용 혐의로도 수사받고 있다. ADHD 치료제 등을 타인 명의로 처방받아 썼다는 의혹이다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612041601032776"
+            },
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25484644"
+            },
+            {
+              "press": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612041056011"
+            }
+          ],
+          "_no": 3
+        },
+        {
+          "title": "텔레그램 '라부부' 운영자 징역 6년",
+          "summary": "텔레그램 마약 판매 채널 '라부부'를 운영한 30대가 징역 6년을 선고받았다. 필리핀 총책 지휘 아래 340만원 상당의 필로폰 등을 직접 판매했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204075700061?input=1195m"
+            }
+          ],
+          "_no": 4
+        }
+      ]
+    },
+    {
+      "name": "예방·교육",
+      "items": [
+        {
+          "title": "베트남 위장형 마약 '칠팟' 주의",
+          "summary": "베트남 현지에서 액상형 전자담배로 위장한 신종 마약 '칠팟'이 확산하고 있다. 외교부가 여행객에게 각별한 주의를 당부했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/replay/view.php?idx=50&key=202612042131047223"
+            }
+          ],
+          "_no": 5
+        }
+      ]
+    },
+    {
+      "name": "정책·제도",
+      "items": [
+        {
+          "title": "대구세관, 여행자 검사 강화",
+          "summary": "대구본부세관이 대구공항을 통한 마약류 밀반입을 막기 위해 여행자 검사체계를 대폭 강화한다고 밝혔다. 최근 인천공항에서 집중단속이 이뤄진 상황이 배경이다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204098900053?input=1195m"
+            }
+          ],
+          "_no": 6
+        },
+        {
+          "title": "관세청 무도 경력 마약수사관 임용",
+          "summary": "관세청이 개청 이래 처음으로 무도 유단자·특수부대 출신 15명을 마약수사관으로 임용했다. 인천공항·서울·부산세관 마약수사부서에 배치돼 밀수 단속을 맡는다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204102600002?input=1195m"
+            }
+          ],
+          "_no": 7
+        },
+        {
+          "title": "대한약사회 마약퇴치본부 준비",
+          "summary": "대한약사회가 자체 마약퇴치 전담기구 '대한마약퇴치운동본부' 운영 준비를 본격화한다. 시도지부별 사업을 모아 공통 사업을 마련하고, 지자체 협력사업도 이어 갈 계획이다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "약사공론",
+              "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550713"
+            }
+          ],
+          "_no": 8
+        }
+      ]
+    },
+    {
+      "name": "기타",
+      "items": [
+        {
+          "title": "트럼프, 빌리 홀리데이 사후 사면",
+          "summary": "트럼프 대통령이 1947년 마약 소지 혐의로 복역한 재즈 가수 빌리 홀리데이를 약 80년 만에 사후 사면했다. 미 법무부가 지난 2일 사면 사실을 발표했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25484898"
+            },
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612051257552792"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261205031200009?input=1195m"
+            }
+          ],
+          "_no": 9
+        },
+        {
+          "title": "'좀비담배' 일본 선수 KBO 논란",
+          "summary": "마약성 물질 에토미데이트 양도 혐의로 일본 구단에서 방출된 야노의 아시아쿼터 영입설이 제기됐다. KBO가 구단들에 불가 입장을 전하며 논란은 일단락됐다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "경향신문",
+              "url": "https://sports.khan.co.kr/article/202612041256003?pt=nv"
+            }
+          ],
+          "_no": 10
+        }
+      ]
+    }
+  ],
+  "daily_comment": "대마 재배, 타인 명의 처방을 통한 치료제 오남용 등 수법이 다양해지고 있어 교육 때 구체적 사례로 활용해 볼 만합니다. 해외여행객에게는 위장형 신종 마약에 대한 안내도 함께 전해 주시기 바랍니다.",
+  "excluded_count": 53,
+  "date": "2026.12.07",
+  "weekend": true
+}
