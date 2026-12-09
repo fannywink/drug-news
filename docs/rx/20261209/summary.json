@@ -1,59 +1,8 @@
 {
-  "headline": "피부미용 위장 프로포폴 불법투약 병원장 구속",
-  "categories": [
-    {
-      "name": "국내 미지정 약물",
-      "items": [
-        {
-          "title": "비대면 초진 트라마돌 처방 제한",
-          "summary": "비대면 진료 제도화 방안에서 초진 시 진통제 트라마돌 경구제와 여드름 치료제를 추가로 제한한다. 기존 마약류·사후피임약·비만치료제 처방 금지도 법제화된다.",
-          "flag": "해외 통제 약물",
-          "sources": [
-            {
-              "press": "데일리팜",
-              "url": "https://new.dailypharm.com/user/news/345440?REFERER=NP"
-            }
-          ],
-          "_no": 1
-        }
-      ]
-    },
-    {
-      "name": "사건·사고",
-      "items": [
-        {
-          "title": "강남 피부과 프로포폴 불법투약",
-          "summary": "대전경찰청이 강남 피부과 병원장을 구속 송치하는 등 55명을 송치했다. 이들은 2020년부터 약 6년간 피부미용 시술을 빙자해 프로포폴을 불법 투약했고, 병원은 약 19억 원을 챙겼다.",
-          "flag": "",
-          "sources": [
-            {
-              "press": "동아일보",
-              "url": "https://www.donga.com/news/Society/article/all/20261207/135156102/2"
-            },
-            {
-              "press": "중앙일보",
-              "url": "https://www.joongang.co.kr/article/25485264"
-            },
-            {
-              "press": "YTN",
-              "url": "https://www.ytn.co.kr/_ln/0115_202612071138364257"
-            },
-            {
-              "press": "경향신문",
-              "url": "https://www.khan.co.kr/article/202612071133001"
-            },
-            {
-              "press": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261207075300063?input=1195m"
-            }
-          ],
-          "_no": 2
-        }
-      ]
-    }
-  ],
-  "daily_comment": "병의원에서 이뤄지는 의료용 마약류 불법 투약은 '시술'로 포장될 수 있다는 점을 교육에서 짚어 주세요. 처방 제도가 바뀌는 만큼 처방약 오남용 위험도 함께 안내할 필요가 있습니다.",
-  "excluded_count": 10,
+  "headline": "최근 48시간 내 브리핑 대상 기사가 없습니다",
+  "categories": [],
+  "daily_comment": "이번 수집분에는 의료용 마약류·일반의약품 오남용을 직접 다룬 기사가 없었습니다. 새로운 사례와 통계가 나오기 전까지 기존 예방교육 자료와 상담 체계를 점검해 두시기 바랍니다.",
+  "excluded_count": 16,
   "date": "2026.12.09",
   "series": "의료용 마약류 브리핑",
   "period_label": "최근 이틀 소식"
