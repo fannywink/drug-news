@@ -1,0 +1,184 @@
+{
+  "headline": "시드니 음악축제서 2명 사망, 약물 과다복용 의심",
+  "categories": [
+    {
+      "name": "사건·사고",
+      "items": [
+        {
+          "title": "시드니 축제 2명 사망·마약 14명 검거",
+          "summary": "호주 시드니 음악축제에서 2명이 숨지고 3명이 병원으로 이송돼 약물 과다복용이 의심된다. 경찰은 MDMA·대마초·LSD·코카인을 압수하고 소지·공급 혐의로 14명을 검거했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Inter/article/all/20261213/135192158/2"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213039100104?input=1195m"
+            }
+          ],
+          "_no": 1
+        },
+        {
+          "title": "파타야 콘도 여성 사망, 20대 체포",
+          "summary": "태국 파타야 콘도에서 한국인 여성이 숨진 채 발견됐고, 2주간 같은 방에 머문 20대 남성이 체포됐다. 남성은 간이 마약 검사에서 양성이었고 과다 투약 사망을 주장했으나 경찰은 살해 가능성도 열어두고 있다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "JTBC",
+              "url": "https://news.jtbc.co.kr/article/NB12332736?influxDiv=NAVER"
+            },
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612140841559196"
+            },
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25487241"
+            },
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Society/article/all/20261214/135193107/1"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212048500104?input=1195m"
+            }
+          ],
+          "_no": 2
+        },
+        {
+          "title": "마약 의심 폭행 피의자, 국과수 음성",
+          "summary": "마약 투약이 의심돼 주택 침입·폭행 혐의를 받던 30대가 간이시약 검사에서는 양성이었다. 그러나 국과수 정밀감정에서는 마약 성분이 검출되지 않았다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0115_202612111912316348"
+            }
+          ],
+          "_no": 3
+        },
+        {
+          "title": "졸피뎀 탄 음료로 약혼남 살해",
+          "summary": "약혼남의 음료에 졸피뎀 성분 수면제를 몰래 타 잠들게 한 뒤 살해한 30대 여성이 살인·절도·마약류관리법 위반 혐의로 송치될 예정이다. 도주 중 사고를 내고 구호 차량을 훔친 혐의도 받는다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25487088"
+            },
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/area/chungcheong/1291764.html"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211101900064?input=1195m"
+            }
+          ],
+          "_no": 4
+        }
+      ]
+    },
+    {
+      "name": "정책·제도",
+      "items": [
+        {
+          "title": "경찰 108일 마약제로 특별단속",
+          "summary": "경찰청은 14일부터 내년 3월 31일까지 108일간 '마약제로 특별단속'을 벌인다. 유흥가·온라인·의료용 마약류 오남용과 유통망·범죄수익 차단에 집중한다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612130936324385"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213009400004?input=1195m"
+            }
+          ],
+          "_no": 5
+        },
+        {
+          "title": "서울경찰 강남 유흥가 마약 단속 강화",
+          "summary": "서울경찰청이 연말연시 특별치안활동의 하나로 강남 유흥가 마약 단속을 강화한다. 청장은 강남경찰서 마약범죄수사팀에 단속 강화를 당부했다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612111051001"
+            }
+          ],
+          "_no": 6
+        }
+      ]
+    },
+    {
+      "name": "기타",
+      "items": [
+        {
+          "title": "미얀마 양귀비 재배 21년 만에 최대",
+          "summary": "유엔마약범죄사무소(UNODC) 보고서에 따르면 올해 미얀마의 양귀비 재배 면적이 21년 만에 최대 규모로 늘었다. 미얀마는 아편 생산 1위 국가이며 골든 트라이앵글 지역에 속한다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212029200104?input=1195m"
+            }
+          ],
+          "_no": 7
+        },
+        {
+          "title": "멕시코 CJNG 범죄 연 25조원 손실",
+          "summary": "마약카르텔 CJNG의 범죄로 멕시코에서 연간 25조원 이상의 경제적 손실이 발생한다는 분석이 나왔다. 손실의 76%는 갈취·납치·마약 밀매 등 범죄에서, 18%는 살인 피해에서 나왔다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212016900087?input=1195m"
+            }
+          ],
+          "_no": 8
+        },
+        {
+          "title": "콜롬비아 정부·반군 대치 격화",
+          "summary": "콜롬비아 새 정부가 마약 카르텔·반군과 전면전에 나서면서 무장 단체와의 대치가 격화하고 있다. 정부는 소탕 의지를 밝혀 내전 재발 우려가 나온다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214001900087?input=1195m"
+            }
+          ],
+          "_no": 9
+        },
+        {
+          "title": "에콰도르군, 마약 갱단 은신처 급습",
+          "summary": "에콰도르 군이 마약 카르텔 하부 조직의 고문 시설로 쓰이던 주택을 급습해 조직원들을 붙잡았다. 이곳에서는 희생자의 흔적을 없애려 악어를 키운 것으로 전해졌다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211126800704?input=1195m"
+            },
+            {
+              "press": "JTBC",
+              "url": "https://news.jtbc.co.kr/article/NB12332528?influxDiv=NAVER"
+            },
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612111022140104"
+            }
+          ],
+          "_no": 10
+        }
+      ]
+    }
+  ],
+  "daily_comment": "해외 축제 사고와 국내 단속 강화 소식은 약물이 소지·공급·과다복용으로 이어질 수 있음을 보여 줍니다. 교육 현장에서는 간이검사 결과만으로 단정하지 않고 정확한 정보를 차분히 전하는 것이 중요합니다.",
+  "excluded_count": 68,
+  "date": "2026.12.14",
+  "weekend": true
+}
