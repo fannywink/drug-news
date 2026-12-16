@@ -3,19 +3,20 @@ name: rx-drug-news
 
 on:
   schedule:
-    - cron: "7 22 * * 0,2,4"   # UTC 일·화·목 22:07 = 한국 월·수·금 07:07
+    - cron: "7 22 * * 0,2,4"   # 한국 월·수·금 07:07에 시작해 미리 만들고, 08:00에 카톡 전송
   workflow_dispatch:         # Actions 화면에서 수동 실행 버튼
 
 permissions:
   contents: write
 
 concurrency:
-  group: news-pages   # 의료용 마약류 브리핑과 겹치지 않게 차례대로 실행
+  group: ${{ github.workflow }}   # 같은 브리핑끼리만 차례대로 실행
   cancel-in-progress: false
 
 jobs:
   run:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04      # 새 Ubuntu 26으로 자동 전환되지 않게 고정
+    timeout-minutes: 90        # 중간에 멈추면 자동 중단(8시까지 기다리는 시간 포함)
     env:
       TZ: Asia/Seoul
     steps:
@@ -26,10 +27,11 @@ jobs:
           python-version: "3.11"
 
       - name: 패키지·브라우저·한글 폰트 설치
+        timeout-minutes: 10
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-          sudo apt-get install -y fonts-noto-cjk
+          sudo apt-get -o Acquire::http::Timeout=30 -o Acquire::Retries=3 install -y fonts-noto-cjk
 
       - name: 기사 수집·요약·카드뉴스 생성
         env:
@@ -40,16 +42,20 @@ jobs:
 
       # 결과를 저장소 docs 폴더에 저장하면 GitHub Pages가 자동으로 웹페이지를 갱신함
       # (Settings → Pages → Deploy from a branch: main /docs)
-      # GitHub 쪽 일시 오류에 대비해 30초 간격으로 5번까지 다시 시도함
+      # 저장 중 충돌이 나면 저장소 최신 상태를 새로 받은 뒤 오늘 만든 파일을 다시 덮어써서 저장함 (5번까지)
       - name: 결과 저장·웹페이지 게시
         run: |
           touch docs/.nojekyll
+          rm -rf /tmp/docs_out && cp -r docs /tmp/docs_out
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add docs
-          git commit -m "의료용 마약류 브리핑 $(date +%Y-%m-%d)" || echo "변경 없음"
           for i in 1 2 3 4 5; do
-            if git pull --rebase -q && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp -r /tmp/docs_out/. docs/
+            git add docs
+            git commit -q -m "의료용 마약류 브리핑 $(date +%Y-%m-%d)" || { echo "변경 없음"; exit 0; }
+            if git push -q origin HEAD:main; then echo "저장 완료"; exit 0; fi
             echo "저장 실패, 30초 뒤 다시 시도 ($i/5)"
             sleep 30
           done
@@ -63,4 +69,5 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
           NEWS_SUBDIR: rx
+          SEND_AT: ${{ github.event_name == 'schedule' && '08:00' || '' }}   # 수동 실행은 바로 전송
         run: python send_kakao.py
