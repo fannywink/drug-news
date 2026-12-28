@@ -1,0 +1,121 @@
+{
+  "headline": "보조금 받아 대마 키운 청년농, 징역 6년",
+  "categories": [
+    {
+      "name": "청소년",
+      "items": [
+        {
+          "title": "약물중독 위험 청소년 실태",
+          "summary": "약물 중독 위험 청소년의 절반이 자살을 생각해 봤다고 답했다. 이들의 마약류 경험률은 24.3%로 비위험군(2%)의 12배를 넘었다.",
+          "youth": true,
+          "sources": [
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/society/schooling/1293876.html"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226042400530?input=1195m"
+            }
+          ],
+          "_no": 1
+        }
+      ]
+    },
+    {
+      "name": "사건·사고",
+      "items": [
+        {
+          "title": "보조금으로 대마 재배한 청년농",
+          "summary": "청년 후계농이 정부 보조금 약 10억 원을 받아 대마를 재배했다가 징역 6년을 선고받았다. 다크웹에 광고하고 텔레그램으로 판매한 수법이 재판에서 지적됐다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/area/capital/1293685.html"
+            },
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Society/article/all/20261225/135265916/1"
+            }
+          ],
+          "_no": 2
+        },
+        {
+          "name": "",
+          "title": "마약상 인질로 잡은 퀵기사 일당",
+          "summary": "퀵서비스 기사 일당이 배달 물품이 마약류임을 알고 판매상을 감금해 현금 2천만 원과 에토미데이트 33개를 빼앗았다. 3명 중 2명이 구속됐고 피해 유통책 3명도 입건됐다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Society/article/all/20261227/135273190/2"
+            },
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612272334396221"
+            },
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226029700004?input=1195m"
+            },
+            {
+              "press": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612271423001"
+            },
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25491025"
+            },
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1293788.html"
+            }
+          ],
+          "_no": 3
+        }
+      ]
+    },
+    {
+      "name": "기타",
+      "items": [
+        {
+          "title": "마약성 진통제 과다투여 의혹 수사",
+          "summary": "경찰이 서울대병원 의료진의 마약성 진통제·진정제 과다 투여 의혹을 수사하며 퇴직 의사 2명도 내사 중이다. 추가 압수수색을 둘러싼 영장심의위가 29일 열린다.",
+          "youth": false,
+          "sources": [
+            {
+              "press": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227011651004?input=1195m"
+            },
+            {
+              "press": "동아일보",
+              "url": "https://www.donga.com/news/Society/article/all/20261227/135273194/2"
+            },
+            {
+              "press": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0103_202612271839125075"
+            },
+            {
+              "press": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25491092"
+            },
+            {
+              "press": "JTBC",
+              "url": "https://news.jtbc.co.kr/article/NB12334982?influxDiv=NAVER"
+            },
+            {
+              "press": "한겨레",
+              "url": "https://www.hani.co.kr/arti/society/society_general/1293702.html"
+            }
+          ],
+          "_no": 4
+        }
+      ]
+    }
+  ],
+  "daily_comment": "청소년 약물 사용은 우울감, 자살 생각과 함께 나타나는 만큼 예방교육에서 정서 지원도 함께 다루면 좋겠습니다. 식욕억제제 같은 의약품 사용 경험도 상담 때 살펴보시기 바랍니다.",
+  "excluded_count": 55,
+  "date": "2026.12.28",
+  "weekend": true
+}
